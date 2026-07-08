@@ -1,6 +1,8 @@
-<div>
-  <ul>
-    <li><a href="{% url "todo:task_list" %}">Home</a></li>
-    <li><a href="{% url "todo:tag_list" %}">Tags</a></li>
-  </ul>
+<div class="list-group">
+    <a href="{% url 'todo:task_list' %}" class="list-group-item list-group-item-action">
+      Home
+    </a>
+    <a href="{% url 'todo:tag_list' %}" class="list-group-item list-group-item-action">
+      Tags
+    </a>
 </div>
